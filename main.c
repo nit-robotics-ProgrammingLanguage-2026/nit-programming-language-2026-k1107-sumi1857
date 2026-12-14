@@ -23,7 +23,7 @@ int main(void)
     }
     else
     {
-        printf("NG");
+        printf("NG\n");
     }
     fclose(fp);
 
