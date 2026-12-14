@@ -19,13 +19,12 @@ int main(void)
     /* TODO: 0 <= idx && idx < size なら %02x で出力、範囲外なら NG を出力 */
     if (0 <= idx && idx < size)
     {
-        printf("%02x\n",(unsigned int)buf[idx]);
+        printf("%02x\n", (unsigned int)buf[idx]);
     }
     else
     {
         printf("NG\n");
     }
-    fclose(fp);
 
     return 0;
 }
